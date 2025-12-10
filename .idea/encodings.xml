@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/mvcapp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcapp/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcpss/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcpss/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcpublishingcontroller/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcpublishingcontroller/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcshapeimpl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcshapeimpl/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcshapesfx/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcshapesfx/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcsubscribingview/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mvcsubscribingview/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pssFx/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pssFx/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pssimpl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pssimpl/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/psswsimpl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/psswsimpl/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/psswsservice/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/psswsservice/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

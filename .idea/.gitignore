@@ -1,0 +1,45 @@
+# Maven target folders
+target/
+*/target/
+**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+shelf/
+workspace.xml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.log
+
+# Artifacts
+*.jar
+*.war
+*.ear
+
+# Temporary
+*.tmp
+*.bak
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml

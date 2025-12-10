@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Locations -->
+    <bean id="kirbyLocation" class="org.abesamis.mvcshapesfx.Location">
+        <property name="x" value="141"/>
+        <property name="y" value="141"/>
+    </bean>
+
+    <!-- Body -->
+    <bean id="kirbyBody" class="org.abesamis.mvcshapeimpl.Circle">
+        <property name="location" ref="kirbyLocation"/>
+        <property name="radius" value="38"/> <!-- 47 * 0.8 -->
+        <property name="fillColor" value="#FFB6C1"/>
+    </bean>
+
+    <!-- Feet -->
+    <bean id="leftFoot" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="113"/>
+                <property name="y" value="175"/>
+            </bean>
+        </property>
+        <property name="width" value="30"/>
+        <property name="height" value="15"/>
+        <property name="fillColor" value="#DC143C"/>
+    </bean>
+
+    <bean id="rightFoot" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="169"/>
+                <property name="y" value="175"/>
+            </bean>
+        </property>
+        <property name="width" value="30"/>
+        <property name="height" value="15"/>
+        <property name="fillColor" value="#DC143C"/>
+    </bean>
+
+    <!-- Arms -->
+    <bean id="leftArm" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="100"/>
+                <property name="y" value="149"/>
+            </bean>
+        </property>
+        <property name="width" value="30"/>
+        <property name="height" value="15"/>
+        <property name="fillColor" value="#FFB6C1"/>
+    </bean>
+
+    <bean id="rightArm" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="182"/>
+                <property name="y" value="149"/>
+            </bean>
+        </property>
+        <property name="width" value="30"/>
+        <property name="height" value="15"/>
+        <property name="fillColor" value="#FFB6C1"/>
+    </bean>
+
+    <!-- Eyes -->
+    <bean id="leftEye" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="130"/>
+                <property name="y" value="132"/>
+            </bean>
+        </property>
+        <property name="width" value="7"/>
+        <property name="height" value="17"/>
+        <property name="fillColor" value="#000000"/>
+    </bean>
+
+    <bean id="rightEye" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="153"/>
+                <property name="y" value="132"/>
+            </bean>
+        </property>
+        <property name="width" value="7"/>
+        <property name="height" value="17"/>
+        <property name="fillColor" value="#000000"/>
+    </bean>
+
+    <!-- Eye colors -->
+    <bean id="leftEyeColor" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="130"/>
+                <property name="y" value="138"/>
+            </bean>
+        </property>
+        <property name="width" value="6"/>
+        <property name="height" value="6"/>
+        <property name="fillColor" value="#4169E1"/>
+    </bean>
+
+    <bean id="rightEyeColor" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="153"/>
+                <property name="y" value="138"/>
+            </bean>
+        </property>
+        <property name="width" value="6"/>
+        <property name="height" value="6"/>
+        <property name="fillColor" value="#4169E1"/>
+    </bean>
+
+    <!-- Eye highlights -->
+    <bean id="leftEyeHighlight" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="130"/>
+                <property name="y" value="130"/>
+            </bean>
+        </property>
+        <property name="width" value="5"/>
+        <property name="height" value="5"/>
+        <property name="fillColor" value="#FFFFFF"/>
+    </bean>
+
+    <bean id="rightEyeHighlight" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="153"/>
+                <property name="y" value="130"/>
+            </bean>
+        </property>
+        <property name="width" value="5"/>
+        <property name="height" value="5"/>
+        <property name="fillColor" value="#FFFFFF"/>
+    </bean>
+
+    <!-- Blush -->
+    <bean id="leftBlush" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="114"/>
+                <property name="y" value="144"/>
+            </bean>
+        </property>
+        <property name="width" value="15"/>
+        <property name="height" value="8"/>
+        <property name="fillColor" value="#FF69B4"/>
+    </bean>
+
+    <bean id="rightBlush" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="168"/>
+                <property name="y" value="144"/>
+            </bean>
+        </property>
+        <property name="width" value="15"/>
+        <property name="height" value="8"/>
+        <property name="fillColor" value="#FF69B4"/>
+    </bean>
+
+    <!-- Mouth -->
+    <bean id="mouth" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="141"/>
+                <property name="y" value="160"/>
+            </bean>
+        </property>
+        <property name="width" value="15"/>
+        <property name="height" value="7"/>
+        <property name="fillColor" value="#8B4513"/>
+    </bean>
+
+    <!-- Tongue -->
+    <bean id="tongue" class="org.abesamis.mvcshapeimpl.Oval">
+        <property name="location">
+            <bean class="org.abesamis.mvcshapesfx.Location">
+                <property name="x" value="142"/>
+                <property name="y" value="162"/>
+            </bean>
+        </property>
+        <property name="width" value="7"/>
+        <property name="height" value="4"/>
+        <property name="fillColor" value="#FF6347"/>
+    </bean>
+
+    <!-- Main Kirby bean -->
+    <bean id="kirby" class="org.abesamis.mvcshapeimpl.Kirby">
+        <property name="location" ref="kirbyLocation"/>
+        <property name="body" ref="kirbyBody"/>
+        <property name="leftFoot" ref="leftFoot"/>
+        <property name="rightFoot" ref="rightFoot"/>
+        <property name="leftArm" ref="leftArm"/>
+        <property name="rightArm" ref="rightArm"/>
+        <property name="leftEye" ref="leftEye"/>
+        <property name="rightEye" ref="rightEye"/>
+        <property name="leftEyeColor" ref="leftEyeColor"/>
+        <property name="rightEyeColor" ref="rightEyeColor"/>
+        <property name="leftEyeHighlight" ref="leftEyeHighlight"/>
+        <property name="rightEyeHighlight" ref="rightEyeHighlight"/>
+        <property name="leftBlush" ref="leftBlush"/>
+        <property name="rightBlush" ref="rightBlush"/>
+        <property name="mouth" ref="mouth"/>
+        <property name="tongue" ref="tongue"/>
+    </bean>
+
+</beans>

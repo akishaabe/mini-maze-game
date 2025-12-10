@@ -1,0 +1,10 @@
+org\abesamis\mvcshapeimpl\Kirby.class
+org\abesamis\mvcshapeimpl\KirbyMazePanel.class
+org\abesamis\mvcshapeimpl\Circle.class
+org\abesamis\mvcshapeimpl\OvalRenderer.class
+org\abesamis\mvcshapeimpl\Oval.class
+org\abesamis\mvcshapeimpl\CircleRenderer.class
+org\abesamis\mvcshapeimpl\OvalMover.class
+org\abesamis\mvcshapeimpl\KirbyMover.class
+org\abesamis\mvcshapeimpl\KirbyRenderer.class
+org\abesamis\mvcshapeimpl\CircleMover.class

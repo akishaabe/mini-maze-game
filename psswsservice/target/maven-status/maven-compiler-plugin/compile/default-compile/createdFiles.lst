@@ -1,0 +1,4 @@
+org\abesamis\psswsservice\PSSWSServiceImpl.class
+org\abesamis\psswsservice\Publisher.class
+org\abesamis\psswsservice\PSSWSService.class
+org\abesamis\psswsservice\Message.class
